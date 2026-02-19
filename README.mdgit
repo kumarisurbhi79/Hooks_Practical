@@ -1,0 +1,1 @@
+"# Hooks_Practical"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/kumarisurbhi79/Hooks_Practical.gitgit push -u origin main
